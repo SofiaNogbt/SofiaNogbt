@@ -1,5 +1,5 @@
 # 💫 About Me:
-Estudante de Sistemas de Informação na Universidade Federal de Itajubá
+Graduanda em Sistemas de Informação Bacharelado pela Universidade Federal de Itajubá - UNIFEI. Membro do projeto Dev-U atuando como Game Designer Júnior.
 
 
 # 💻 Tech Stack:
